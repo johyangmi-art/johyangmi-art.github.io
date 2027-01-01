@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f5f0">
+  <meta name="theme-color" content="#ffffff">
   <meta name="description" content="조향미 Jo Hyangmi — 도자 조각, 설치, 지역 협업. 작품과 전시, 프로젝트 아카이브.">
   <title>조향미 | Jo Hyangmi</title>
   <link rel="stylesheet" href="styles.css">
@@ -14,55 +14,54 @@
   <a class="skip" href="#main" data-t="skip">본문으로 이동</a>
   <header class="header">
     <div class="header-inner">
-      <a class="brand" href="#home" aria-label="Jo Hyangmi home"><span class="brand-ko">조향미</span><span>JO HYANGMI</span></a>
+      <a class="brand" href="#home" aria-label="Jo Hyangmi home"><span class="brand-ko">조향미</span><span>Jo Hyangmi</span></a>
       <button class="menu-toggle" id="menu-toggle" aria-controls="nav" aria-expanded="false" data-t="menu">메뉴</button>
       <nav id="nav" aria-label="Main navigation">
-        <a href="#works" data-t="works">작품</a><a href="#exhibitions" data-t="exhibitions">전시</a><a href="#projects" data-t="projects">프로젝트</a><a href="#about" data-t="about">작가</a><a id="contact-nav" href="#contact" data-t="contact" hidden>연락처</a>
+        <a href="#home" data-t="home">홈</a><a href="#works" data-t="works">작품</a><a href="#exhibitions" data-t="exhibitions">전시</a><a href="#projects" data-t="projects">프로젝트</a><a href="#about" data-t="about">작가</a><a href="#cv" data-t="cv">이력</a><a id="contact-nav" href="#contact" data-t="contact" hidden>연락처</a>
       </nav>
       <div class="language" aria-label="Language"><button data-lang="ko" class="active" aria-pressed="true">KO</button><span>/</span><button data-lang="en" aria-pressed="false">EN</button></div>
     </div>
   </header>
   <main id="main">
-    <section id="home" class="hero wrap" aria-labelledby="hero-title">
-      <div class="hero-text">
-        <div class="hero-intro"><span class="rule"></span><span data-t="practice">작가 아카이브</span></div>
-        <h1 id="hero-title">조향미</h1>
-        <div class="hero-name-en" id="hero-name-en">Jo Hyangmi</div>
-        <p id="hero-role" class="hero-role"></p>
-        <p id="hero-description" class="hero-description"></p>
-        <a class="text-link hero-link" href="#works"><span data-t="viewworks">작품 보기</span><span aria-hidden="true">↗</span></a>
-      </div>
+    <section id="home" class="hero wrap" aria-label="Home">
       <figure class="hero-image">
         <img id="hero-img" alt="" fetchpriority="high">
         <figcaption><span id="hero-caption"></span><span id="hero-credit"></span></figcaption>
       </figure>
+      <div class="hero-text">
+        <h1 id="hero-title">조향미</h1>
+        <span id="hero-name-en">Jo Hyangmi</span>
+        <p id="hero-role" class="hero-role"></p>
+        <p id="hero-description" class="hero-description"></p>
+        <a class="text-link hero-link" href="#works" data-t="viewworks">작품 보기</a>
+      </div>
     </section>
     <section id="works" class="section wrap" aria-labelledby="works-title">
-      <div class="section-heading"><div><p class="eyebrow">WORKS</p><h2 id="works-title" data-t="selectedworks">주요 작품</h2></div><p class="section-note" data-t="worknote">도자 조각과 설치, 일상의 흔적.</p></div>
+      <div class="section-heading"><h2 id="works-title" data-t="works">작품</h2></div>
       <div id="filters" class="filters" aria-label="Works filter"></div>
       <div id="works-grid" class="works-grid"></div>
     </section>
     <section id="exhibitions" class="section exhibition-section" aria-labelledby="exhibitions-title">
       <div class="wrap">
-        <div class="section-heading"><div><p class="eyebrow">EXHIBITIONS</p><h2 id="exhibitions-title" data-t="exhibitions">전시</h2></div><a class="text-link" href="#cv"><span data-t="archive">전체 전시 이력</span><span aria-hidden="true">↗</span></a></div>
+        <div class="section-heading"><h2 id="exhibitions-title" data-t="exhibitions">전시</h2><a class="text-link" href="#cv" data-t="archive">전체 전시 이력</a></div>
         <div id="exhibition-grid" class="exhibition-grid"></div>
       </div>
     </section>
     <section id="projects" class="section wrap" aria-labelledby="projects-title">
-      <div class="section-heading"><div><p class="eyebrow">PROJECTS</p><h2 id="projects-title" data-t="projects">프로젝트</h2></div><p class="section-note" data-t="projectnote">지역, 장소, 사람을 연결하는 작업.</p></div>
+      <div class="section-heading"><h2 id="projects-title" data-t="projects">프로젝트</h2></div>
       <div id="projects-grid" class="projects-grid"></div>
     </section>
     <section id="about" class="section about-section" aria-labelledby="about-title">
       <div class="wrap">
-        <div class="section-heading"><div><p class="eyebrow">ABOUT</p><h2 id="about-title" data-t="artisttitle">작가 소개</h2></div></div>
+        <div class="section-heading"><h2 id="about-title" data-t="artisttitle">작가 소개</h2></div>
         <div class="about-grid">
           <figure class="about-image"><img src="assets/images/stupa-hands.webp" alt="도자 탑을 설치하는 손" loading="lazy"><figcaption data-t="aboutcaption">플라스틱 스투파, 설치 과정 · 2026</figcaption></figure>
           <div class="about-text"><h3 id="about-name">조향미</h3><p class="about-role" id="about-role"></p><p id="about-statement"></p></div>
         </div>
-        <div id="cv" class="cv"><h3 data-t="cv">이력</h3><div id="cv-groups"></div></div>
       </div>
     </section>
-    <section id="contact" class="section wrap contact-section" hidden><p class="eyebrow">CONTACT</p><h2 data-t="contact">연락처</h2><div id="contact-links"></div></section>
+    <section id="cv" class="section wrap cv" aria-labelledby="cv-title"><div class="section-heading"><h2 id="cv-title" data-t="cv">이력</h2></div><div id="cv-groups"></div></section>
+    <section id="contact" class="section wrap contact-section" hidden><div class="section-heading"><h2 data-t="contact">연락처</h2></div><div id="contact-links"></div></section>
   </main>
   <footer class="footer"><div class="wrap footer-inner"><div><a class="brand footer-brand" href="#home">JO HYANGMI <span>조향미</span></a><p data-t="copyright">© 조향미. 작품 및 이미지의 권리는 각 저작권자에게 있습니다.</p></div><a href="#home" class="text-link" data-t="top">맨 위로 ↑</a></div></footer>
   <dialog id="detail-dialog" aria-labelledby="detail-title"><div class="dialog-shell"><button class="close" id="dialog-close" type="button" aria-label="닫기">×</button><div id="detail-body"></div></div></dialog>

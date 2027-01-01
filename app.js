@@ -12,6 +12,21 @@
   let currentDetail = null;
   let lastFocus = null;
   let previousAnchor = '#works';
+  translations.ko.home = '홈';
+  translations.en.home = 'Home';
+  const pages = ['home','works','exhibitions','projects','about','cv','contact'];
+  const listingPage = type => ({work:'works',exhibition:'exhibitions',project:'projects'})[type];
+  function showPage(page) {
+    if(!pages.includes(page) || (page==='contact' && $('contact').hidden)) page='home';
+    const changed = document.body.dataset.page!==page;
+    document.body.dataset.page=page;
+    pages.forEach(id=>$(id).classList.toggle('active-page',id===page));
+    $('nav').querySelectorAll('a').forEach(a=>{
+      if(a.hash==='#'+page) a.setAttribute('aria-current','page');
+      else a.removeAttribute('aria-current');
+    });
+    if(changed) window.scrollTo(0,0);
+  }
   const t = key => translations[lang][key] || key;
   const bi = (obj, key) => lang === 'en' ? (obj[key+'En'] || obj[key] || '') : (obj[key] || obj[key+'En'] || '');
   function element(tag, className, content) {
@@ -29,7 +44,7 @@
     const button = element('button','card'); button.type='button';
     button.setAttribute('aria-label', bi(item,'title'));
     const visual = element('div','card-image');
-    if (item.cover) visual.append(image(item.cover, bi(item,'title'),false));
+    if (item.cover) visual.append(image(item.cover, bi(item,'title')));
     else visual.classList.add('no-cover');
     const cap=element('div','card-caption'); const text=element('div');
     if(type !== 'work' && bi(item,'kind')) text.append(element('span','card-badge',bi(item,'kind')));
@@ -127,8 +142,9 @@
   function handleHash() {
     const match=location.hash.match(/^#(work|exhibition|project)\/(.*)$/);
     if(match){const list=match[1]==='work'?data.works:match[1]==='exhibition'?data.exhibitions:data.projects;let id;try{id=decodeURIComponent(match[2]);}catch(_){return;}
-      const item=list.find(x=>x.id===id);if(item)openDetail(match[1],item,false);
-    }else if(currentDetail)closeDetail(false);
+      const item=list.find(x=>x.id===id);if(item){showPage(listingPage(match[1]));previousAnchor='#'+listingPage(match[1]);openDetail(match[1],item,false);}
+      else showPage(listingPage(match[1]));
+    }else {if(currentDetail)closeDetail(false);showPage(location.hash.slice(1)||'home');}
   }
   $('dialog-close').onclick=()=>closeDetail(true);
   $('detail-dialog').addEventListener('cancel',e=>{e.preventDefault();closeDetail(true);});
