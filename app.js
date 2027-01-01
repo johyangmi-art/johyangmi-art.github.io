@@ -69,8 +69,10 @@
   }
   function renderWorks() {
     const works = currentSeries==='all'?data.works:data.works.filter(item=>item.series===currentSeries);
+    const latestYear = item => Math.max(0, ...(String(item.year || '').match(/\b\d{4}\b/g) || []).map(Number));
+    const orderedWorks = [...works].sort((a,b)=>latestYear(b)-latestYear(a));
     $('works-grid').classList.toggle('is-all',currentSeries==='all');
-    $('works-grid').replaceChildren(...works.map(w=>card(w,'work')));
+    $('works-grid').replaceChildren(...orderedWorks.map(w=>card(w,'work')));
     if(!works.length) $('works-grid').append(element('p','card-meta',t('empty')));
   }
   function renderCV() {
@@ -117,14 +119,20 @@
     const header=element('div','detail-header');
     const mainVisual=element('figure');
     const cover=item.cover || item.images?.[0]?.src;
+    const gallery=(item.images||[]).filter(x=>x.src!==cover);
     if(cover){mainVisual.append(image(cover,title,false));const credit=(item.images||[]).find(x=>x.src===cover)?.credit;if(credit) mainVisual.append(element('figcaption','detail-credit',credit));}
     const text=element('div');text.append(element('p','eyebrow', type==='work'?bi(item,'series'):bi(item,'kind')));
     const h=element('h2','detail-title',title);h.id='detail-title';text.append(h);
     [bi(item,'date')||item.year,bi(item,'venue'),bi(item,'material'),bi(item,'size')].filter(Boolean).forEach(s=>text.append(element('p','detail-meta',s)));
     text.append(element('p','detail-description',bi(item,'description')));
     if(item.url && /^https:\/\//i.test(item.url)){const link=element('a','text-link detail-link',t('video')+' ↗');link.href=item.url;link.target='_blank';link.rel='noopener noreferrer';text.append(link);}
+    if(gallery.length){
+      const viewPhotos=element('button','text-link detail-link detail-photos-button',lang==='ko'?`추가 사진 ${gallery.length}장 보기 ↓`:`View ${gallery.length} more ${gallery.length===1?'photo':'photos'} ↓`);
+      viewPhotos.type='button';
+      viewPhotos.onclick=()=>body.querySelector('.detail-gallery').scrollIntoView({block:'start'});
+      text.append(viewPhotos);
+    }
     header.append(mainVisual,text);body.append(header);
-    const gallery=(item.images||[]).filter(x=>x.src!==cover);
     if(gallery.length){const section=element('div','detail-gallery');gallery.forEach(g=>{
       const fig=element('figure');fig.append(image(g.src,bi(g,'caption')||title));const cap=element('figcaption','',bi(g,'caption'));if(g.credit)cap.append(element('small','',g.credit));fig.append(cap);section.append(fig);
     });body.append(section);}

@@ -114,6 +114,8 @@ main > section.active-page { display: block; }
 .detail-gallery figcaption { margin-top: 9px; font-size: 12px; color: var(--muted); }
 .detail-gallery figcaption small { display: block; font-size: 10px; }
 .detail-link { margin-top: 16px; }
+.detail-photos-button { display: block; padding: 0; border: 0; border-bottom: 1px solid #9b9b9b; background: transparent; }
+.detail-gallery { scroll-margin-top: 24px; }
 body.dialog-open { overflow: hidden; }
 
 @media(max-width: 1050px) {
