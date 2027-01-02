@@ -240,8 +240,8 @@ window.PORTFOLIO = {
     },
     {
       "id": "catalog-s05",
-      "title": "도봉 원형 자탑 (25cm)",
-      "titleEn": "Dobong Circular Ceramic Stupa (25 cm)",
+      "title": "도봉 원형 자탑",
+      "titleEn": "Dobong Circular Ceramic Stupa",
       "series": "플라스틱 스투파",
       "seriesEn": "Plastic Stupa",
       "year": "2026",
@@ -255,8 +255,8 @@ window.PORTFOLIO = {
       "images": [
         {
           "src": "assets/images/catalog-s05.webp",
-          "caption": "도봉 원형 자탑 (25cm)",
-          "captionEn": "Dobong Circular Ceramic Stupa (25 cm)",
+          "caption": "도봉 원형 자탑",
+          "captionEn": "Dobong Circular Ceramic Stupa",
           "credit": "사진 박재영 / Photo: Park Jaeyoung"
         },
         {
@@ -281,8 +281,8 @@ window.PORTFOLIO = {
     },
     {
       "id": "catalog-s06",
-      "title": "도봉 원형 자탑 (28.5cm)",
-      "titleEn": "Dobong Circular Ceramic Stupa (28.5 cm)",
+      "title": "도봉 원형 자탑",
+      "titleEn": "Dobong Circular Ceramic Stupa",
       "series": "플라스틱 스투파",
       "seriesEn": "Plastic Stupa",
       "year": "2026",
@@ -296,8 +296,8 @@ window.PORTFOLIO = {
       "images": [
         {
           "src": "assets/images/catalog-s06.webp",
-          "caption": "도봉 원형 자탑 (28.5cm)",
-          "captionEn": "Dobong Circular Ceramic Stupa (28.5 cm)",
+          "caption": "도봉 원형 자탑",
+          "captionEn": "Dobong Circular Ceramic Stupa",
           "credit": "사진 박재영 / Photo: Park Jaeyoung"
         },
         {
@@ -508,8 +508,8 @@ window.PORTFOLIO = {
     },
     {
       "id": "catalog-s17",
-      "title": "BA-8 — 리유저블 구역 부분",
-      "titleEn": "BA-8, Re-usable Zone (detail)",
+      "title": "BA-8",
+      "titleEn": "BA-8",
       "series": "플라스틱 스투파",
       "seriesEn": "Plastic Stupa",
       "year": "2026",
@@ -523,16 +523,16 @@ window.PORTFOLIO = {
       "images": [
         {
           "src": "assets/images/catalog-s17.webp",
-          "caption": "BA-8 — 리유저블 구역 부분",
-          "captionEn": "BA-8, Re-usable Zone (detail)",
+          "caption": "BA-8",
+          "captionEn": "BA-8",
           "credit": "사진 박재영 / Photo: Park Jaeyoung"
         }
       ]
     },
     {
       "id": "catalog-s18",
-      "title": "DS-32 — 일용제상 부분",
-      "titleEn": "DS-32, Table of Daily Offerings (detail)",
+      "title": "DS-32",
+      "titleEn": "DS-32",
       "series": "플라스틱 스투파",
       "seriesEn": "Plastic Stupa",
       "year": "2026",
@@ -546,8 +546,8 @@ window.PORTFOLIO = {
       "images": [
         {
           "src": "assets/images/reusable-detail.webp",
-          "caption": "DS-32 — 일용제상 부분",
-          "captionEn": "DS-32, Table of Daily Offerings (detail)",
+          "caption": "DS-32",
+          "captionEn": "DS-32",
           "credit": "사진 박재영 / Photo: Park Jaeyoung"
         },
         {
@@ -560,8 +560,8 @@ window.PORTFOLIO = {
     },
     {
       "id": "catalog-s19",
-      "title": "DS-26 — 일용제상 부분",
-      "titleEn": "DS-26, Table of Daily Offerings (detail)",
+      "title": "DS-26",
+      "titleEn": "DS-26",
       "series": "플라스틱 스투파",
       "seriesEn": "Plastic Stupa",
       "year": "2026",
@@ -575,8 +575,8 @@ window.PORTFOLIO = {
       "images": [
         {
           "src": "assets/images/catalog-s19.webp",
-          "caption": "DS-26 — 일용제상 부분",
-          "captionEn": "DS-26, Table of Daily Offerings (detail)",
+          "caption": "DS-26",
+          "captionEn": "DS-26",
           "credit": "사진 박재영 / Photo: Park Jaeyoung"
         },
         {
@@ -595,8 +595,8 @@ window.PORTFOLIO = {
     },
     {
       "id": "catalog-s20",
-      "title": "JM-8 — 일용제상 부분",
-      "titleEn": "JM-8, Table of Daily Offerings (detail)",
+      "title": "JM-8",
+      "titleEn": "JM-8",
       "series": "플라스틱 스투파",
       "seriesEn": "Plastic Stupa",
       "year": "2026",
@@ -610,8 +610,8 @@ window.PORTFOLIO = {
       "images": [
         {
           "src": "assets/images/catalog-s20.webp",
-          "caption": "JM-8 — 일용제상 부분",
-          "captionEn": "JM-8, Table of Daily Offerings (detail)",
+          "caption": "JM-8",
+          "captionEn": "JM-8",
           "credit": "사진 박재영 / Photo: Park Jaeyoung"
         }
       ]
@@ -677,6 +677,12 @@ window.PORTFOLIO = {
           "caption": "플라스틱 스투파 조향미 2026.9.4~9.10",
           "captionEn": "Plastic Stupa, Jo Hyangmi, 2026.9.4–9.10",
           "credit": "사진 박재영 / Photo: Park Jaeyoung"
+        },
+        {
+          "src": "assets/images/catalog-s22-front-101.webp",
+          "caption": "정면 설치 모습",
+          "captionEn": "Front installation view",
+          "credit": "작가 제공 사진 / Artist archive"
         }
       ]
     },
@@ -733,7 +739,7 @@ window.PORTFOLIO = {
       ]
     },
     {
-      "id": "catalog-s09",
+      "id": "tower-2025",
       "title": "씨유 샌드위치 자탑",
       "titleEn": "CU Sandwich Ceramic Stupa",
       "series": "플라스틱 스투파",
@@ -893,47 +899,6 @@ window.PORTFOLIO = {
           "caption": "상단 디테일",
           "captionEn": "Upper detail",
           "credit": "작가 제공 스튜디오 사진 / Artist archive"
-        }
-      ]
-    },
-    {
-      "id": "tower-2025",
-      "title": "식품 용기로 쌓은 자탑",
-      "titleEn": "Food-container Stupas",
-      "series": "플라스틱 스투파",
-      "seriesEn": "Plastic Stupa",
-      "year": "2025",
-      "material": "도자, 슬립캐스팅, 유약, 고온소성",
-      "materialEn": "Ceramic, slip casting, glaze, high-temperature firing",
-      "size": "개별 크기",
-      "sizeEn": "Individual dimensions",
-      "cover": "assets/images/cu-sandwich.webp",
-      "description": "편의점과 배달식품 용기의 형태를 옮긴 연작. 씨유 샌드위치 자탑, 덴마크 요거트 자탑, 도미노 피클 자탑, 단무지 자탑.",
-      "descriptionEn": "A group of works taking their forms from convenience-store and delivered-food containers.",
-      "images": [
-        {
-          "src": "assets/images/cu-sandwich.webp",
-          "caption": "씨유 샌드위치 자탑, 16 × 16 × 10 cm",
-          "captionEn": "CU Sandwich Ceramic Stupa, 16 × 16 × 10 cm",
-          "credit": "사진 박재영 / Photo: Park Jaeyoung"
-        },
-        {
-          "src": "assets/images/denmark-yogurt.webp",
-          "caption": "덴마크 요거트 자탑, 18 × 16 × 16 cm",
-          "captionEn": "Denmark Yogurt Ceramic Stupa, 18 × 16 × 16 cm",
-          "credit": "사진 박재영 / Photo: Park Jaeyoung"
-        },
-        {
-          "src": "assets/images/domino-pickle.webp",
-          "caption": "도미노 피클 자탑, 23 × 13 × 13 cm",
-          "captionEn": "Domino Pickle Ceramic Stupa, 23 × 13 × 13 cm",
-          "credit": "사진 박재영 / Photo: Park Jaeyoung"
-        },
-        {
-          "src": "assets/images/pickled-radish.webp",
-          "caption": "단무지 자탑, 17 × 16.5 × 12.5 cm",
-          "captionEn": "Pickled Radish Ceramic Stupa, 17 × 16.5 × 12.5 cm",
-          "credit": "사진 박재영 / Photo: Park Jaeyoung"
         }
       ]
     },

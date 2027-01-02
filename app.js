@@ -150,7 +150,7 @@
   function handleHash() {
     const match=location.hash.match(/^#(work|exhibition|project)\/(.*)$/);
     if(match){const list=match[1]==='work'?data.works:match[1]==='exhibition'?data.exhibitions:data.projects;let id;try{id=decodeURIComponent(match[2]);}catch(_){return;}
-      const item=list.find(x=>x.id===id);if(item){showPage(listingPage(match[1]));previousAnchor='#'+listingPage(match[1]);openDetail(match[1],item,false);}
+      const item=list.find(x=>x.id===id)||(match[1]==='work'&&id==='catalog-s09'?list.find(x=>x.id==='tower-2025'):null);if(item){showPage(listingPage(match[1]));previousAnchor='#'+listingPage(match[1]);openDetail(match[1],item,false);}
       else showPage(listingPage(match[1]));
     }else {if(currentDetail)closeDetail(false);showPage(location.hash.slice(1)||'home');}
   }
